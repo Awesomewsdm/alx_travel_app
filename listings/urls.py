@@ -4,10 +4,10 @@ from .views import ListingViewSet, BookingViewSet
 
 # Create a router and register our viewsets with it
 router = DefaultRouter()
-router.register(r'listings', ListingViewSet)
-router.register(r'bookings', BookingViewSet)
+router.register(r"listings", ListingViewSet)
+router.register(r"bookings", BookingViewSet)
 
 # The API URLs are now determined automatically by the router
 urlpatterns = [
-    path('', include(router.urls)),
+    path("", include(router.urls)),
 ]
